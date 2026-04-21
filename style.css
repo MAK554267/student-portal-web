@@ -1,0 +1,107 @@
+/* Cyberpunk Terminal Theme */
+
+body {
+    background-color: #0a0a0a;
+    color: #00ffcc;
+    font-family: "Courier New", monospace;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #000 !important;
+    border-bottom: 2px solid #00ffcc;
+}
+
+.navbar-brand {
+    color: #00ffcc !important;
+    font-weight: bold;
+}
+
+.navbar .btn {
+    background-color: transparent;
+    border: 1px solid #00ffcc;
+    color: #00ffcc;
+}
+
+.navbar .btn:hover {
+    background-color: #00ffcc;
+    color: black;
+}
+
+/* Containers */
+.container {
+    border: 1px solid #00ffcc;
+    padding: 20px;
+    box-shadow: 0 0 15px #00ffcc;
+    border-radius: 10px;
+}
+
+/* Inputs */
+input, textarea, select {
+    background-color: black !important;
+    color: #00ffcc !important;
+    border: 1px solid #00ffcc !important;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #00ffaa;
+}
+
+/* Buttons */
+
+.btn {
+    background: transparent !important;
+    border: 2px solid #00f7ff !important;
+    color: #00f7ff !important;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-transform: uppercase;
+
+    box-shadow: 0 0 5px #00f7ff,
+                0 0 10px #00f7ff inset;
+
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.btn:hover {
+    background: #00f7ff !important;
+    color: black !important;
+
+    box-shadow: 0 0 10px #00f7ff,
+                0 0 20px #00f7ff,
+                0 0 40px #00f7ff;
+}
+
+/* Active Click Effect */
+.btn:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 5px #00f7ff inset;
+}
+
+/* Headings */
+h1, h2, h3 {
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+/* Glow effect */
+.container:hover {
+    box-shadow: 0 0 25px #00ffcc;
+}
+
+/* Cursor blink effect (optional cool effect) */
+body::after {
+    content: "_";
+    animation: blink 1s infinite;
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}

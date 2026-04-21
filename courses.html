@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand">COURSE TERMINAL</a>
+        <a href="dashboard.html" class="btn btn-light">← Back</a>
+    </div>
+</nav>
+
+<div class="container mt-5 text-center">
+
+    <h2>>> SELECT YOUR COURSES</h2>
+    <p>>> Initializing modules...</p>
+
+    <div class="mt-4 text-start" style="max-width: 400px; margin: auto;">
+
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" value="Web Development">
+            <label class="form-check-label">[ ] Web Development</label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" value="Artificial Intelligence">
+            <label class="form-check-label">[ ] Artificial Intelligence</label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" value="Database Systems">
+            <label class="form-check-label">[ ] Database Systems</label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" value="Mobile App Development">
+            <label class="form-check-label">[ ] Mobile App Development</label>
+        </div>
+
+    </div>
+
+    <button class="btn btn-primary mt-4 w-50" onclick="submitCourses()">
+        >>> EXECUTE SELECTION
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
